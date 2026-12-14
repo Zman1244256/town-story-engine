@@ -1,0 +1,1380 @@
+{
+ "cast": {
+  "leo": "red",
+  "nora": "nora",
+  "dex": "dex",
+  "milo": "milo",
+  "mayor": "mayor",
+  "grandma": "grandma",
+  "principal": "principal",
+  "mom": "mom"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "milo": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w1",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "bug",
+     "at": "w2",
+     "to": 1,
+     "dur": 0.7
+    },
+    {
+     "who": "milo",
+     "do": "bug",
+     "at": "w7",
+     "to": 2
+    },
+    {
+     "who": "milo",
+     "do": "bug",
+     "at": "w9",
+     "to": 3
+    },
+    {
+     "who": "milo",
+     "do": "fly",
+     "at": "w10",
+     "h": 5
+    }
+   ],
+   "signs": [
+    {
+     "text": "IM LAIT",
+     "over": "milo",
+     "z": 8.2,
+     "show": 0,
+     "color": "#f87171"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.5
+    ]
+   ],
+   "text": "In this town, misspell one word and you turn into a bug."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "hold",
+     "at": 0,
+     "item": "homework"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "dex",
+     "do": "bug",
+     "at": "w6",
+     "to": 2
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w6+0.10",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SKOOL",
+     "over": "dex",
+     "show": "w2",
+     "color": "#f87171"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "text": "Dex wrote \"skool\" on his homework. Antennae."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     -1.5,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "marker"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "mayor",
+     "do": "bug",
+     "at": "w7",
+     "to": 3
+    },
+    {
+     "who": "mayor",
+     "do": "fly",
+     "at": "w7+0.10",
+     "h": 4
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w7+0.10",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WELCOM",
+     "pos": [
+      2.5,
+      0,
+      5.2
+     ],
+     "show": "w3",
+     "color": "#f87171"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "The mayor painted \"welcom\" on a sign. Wings."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w1",
+     "face": "love"
+    },
+    {
+     "who": "grandma",
+     "do": "turkey",
+     "at": "w4+0.10",
+     "id": "g"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LUV YOU",
+     "over": "grandma",
+     "show": "w2",
+     "color": "#f87171"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Grandma texted \"luv you.\" Beetle.",
+   "turkeys": [
+    {
+     "id": "g",
+     "at": "grandma",
+     "style": "beetle:#a855f7"
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "And me? I'm the worst speller in town.",
+   "signs": [
+    {
+     "text": "WURST SPELER",
+     "over": "leo",
+     "show": "w4",
+     "color": "#f87171"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": 0,
+     "to": 1,
+     "dur": 0.8
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "cry"
+    }
+   ],
+   "signs": [
+    {
+     "text": "41",
+     "over": "leo",
+     "show": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I've been a bug forty-one times."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     1.8,
+     0.5,
+     -8
+    ],
+    "leo": [
+     -1.8,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "A+",
+     "over": "nora",
+     "show": "w6"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "text": "My best friend Nora is the best speller in school."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "She's never turned into anything.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "signs": [
+    {
+     "text": "OLD RULE",
+     "pos": [
+      0,
+      0,
+      6.8
+     ],
+     "show": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "But there's an old rule nobody remembers."
+  },
+  {
+   "set": "baseplate",
+   "place": {
+    "leo": [
+     -2.5,
+     0.5,
+     10
+    ],
+    "milo": [
+     2.5,
+     0.5,
+     -10
+    ]
+   },
+   "bugs": {
+    "milo": 2
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      2.5,
+      0.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "cure",
+     "at": "w12"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w12",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CAT",
+     "over": "leo",
+     "show": "w9",
+     "color": "#4ade80"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "A bug turns back if the worst speller in town spells one word perfectly.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w11",
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.4,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "SPELLING BEE",
+     "pos": [
+      0,
+      -1,
+      7.0
+     ],
+     "show": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "Today was the spelling bee."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -2,
+     0.5,
+     30
+    ],
+    "nora": [
+     2.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      2.5,
+      0.5
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "Principal Grimm hates Nora.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips",
+     "face": "evil"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "So he picked the longest word ever."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      1.7,
+      0.4,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "ANTIDISESTABLISHMENTARIANISM",
+     "pos": [
+      0,
+      0,
+      6.2
+     ],
+     "show": 0,
+     "size": 0.45
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "Antidisestablishmentarianism.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "scream"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WRONG!",
+     "over": "nora",
+     "show": "w2",
+     "color": "#f87171"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "She missed one letter.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "bug",
+     "at": 0,
+     "to": 1,
+     "dur": 1.0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0.1,
+     "face": "terror"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "Spots climbed up her arms."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     10
+    ]
+   },
+   "bugs": {
+    "nora": 1
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "bug",
+     "at": "w1",
+     "to": 2
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "Antennae popped out."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "mom": [
+     -9,
+     0.5,
+     -90
+    ],
+    "nora": [
+     1.5,
+     0.5,
+     -10
+    ]
+   },
+   "bugs": {
+    "nora": 2
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.2,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": "w4",
+     "to": "nora"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w6",
+     "face": "sad"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "cry"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "Mom ran up and hugged her. Nothing."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "bugs": {
+    "nora": 2
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "bug",
+     "at": "w1",
+     "to": 3
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": "w4",
+     "h": 9,
+     "dur": 0.8
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "Then wings. And she flew away.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "nora",
+     "size": "wide",
+     "height": "ground",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hips",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "\"Good luck, worst speller,\" the principal laughed.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     -14,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I chased her all the way to the playground."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     0,
+     -2.5,
+     0
+    ]
+   },
+   "bugs": {
+    "nora": 3
+   },
+   "flying": {
+    "nora": 4
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "She was buzzing over the sandbox."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "think",
+     "face": "sus"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "That's when I realized there's only one word I can spell perfectly."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     -2,
+     1.0,
+     10
+    ],
+    "nora": [
+     2,
+     -1.5,
+     -10
+    ]
+   },
+   "bugs": {
+    "nora": 3
+   },
+   "flying": {
+    "nora": 3
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2,
+      -1.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "talk"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Her name. N. O. R. A.",
+   "signs": [
+    {
+     "text": "N",
+     "pos": [
+      0,
+      -0.5,
+      7.2
+     ],
+     "show": "w2",
+     "color": "#4ade80"
+    },
+    {
+     "text": "NO",
+     "pos": [
+      0,
+      -0.5,
+      7.2
+     ],
+     "show": "w3",
+     "color": "#4ade80"
+    },
+    {
+     "text": "NOR",
+     "pos": [
+      0,
+      -0.5,
+      7.2
+     ],
+     "show": "w4",
+     "color": "#4ade80"
+    },
+    {
+     "text": "NORA",
+     "pos": [
+      0,
+      -0.5,
+      7.2
+     ],
+     "show": "w5",
+     "color": "#4ade80"
+    }
+   ]
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     -2,
+     1.0,
+     10
+    ],
+    "nora": [
+     1.5,
+     -1.0,
+     -10
+    ]
+   },
+   "bugs": {
+    "nora": 3
+   },
+   "flying": {
+    "nora": 3
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "cure",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0.1,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.1,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Sparkles exploded."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     0,
+     2.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "drop",
+     "at": 0,
+     "height": 8
+    },
+    {
+     "who": "leo",
+     "do": "scoop",
+     "at": "w1",
+     "target": "nora"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Nora dropped right into my arms.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CONGRATULATIONS",
+     "pos": [
+      0,
+      0,
+      6.6
+     ],
+     "show": "w7",
+     "size": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Then the principal clapped and said, \"Now spell congratulations.\""
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     -1,
+     0.5,
+     0
+    ],
+    "nora": [
+     3.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "nod": -20
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I looked down at my arm."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "bug",
+     "at": 0,
+     "to": 1,
+     "dur": 0.5
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Spots."
+  }
+ ]
+}
